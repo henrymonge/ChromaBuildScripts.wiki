@@ -1,0 +1,97 @@
+{| class=wikitable
+|+ Quda options and rocm compatibility
+! Option
+! rocm 5.3.0
+! rocm 6.2.0
+|-
+! -DQUDA_DIRAC_CLOVER 
+| Cell 2  || ON
+|-
+! -DQUDA_DIRAC_CLOVER_HASENBUSCH 
+| Cell B  || OFF 
+|-
+! -DQUDA_DIRAC_DOMAIN_WALL
+| Cell B  || OFF
+|-
+! -DQUDA_MDW_FUSED_LS_LIST 
+| Cell B  || "8" 
+|-
+! -DQUDA_DIRAC_NDEG_TWISTED_MASS 
+| Cell B  || OFF 
+|-
+! -DQUDA_DIRAC_STAGGERED 
+| Cell B  || ON
+|-
+! -DQUDA_LAPLACE 
+| Cell B  || ON
+|-
+! -DQUDA_DIRAC_TWISTED_MASS 
+| Cell B  || OFF 
+|-
+! -DQUDA_DIRAC_TWISTED_CLOVER
+| Cell B  || OFF
+|- 
+! -DQUDA_DIRAC_WILSON 
+| Cell B  || ON
+|-
+! -DQUDA_DYNAMIC_CLOVER
+| Cell B  || OFF 
+|-
+! -DQUDA_FORCE_GAUGE 
+| Cell B  || ON 
+|-
+! -DQUDA_FORCE_HISQ 
+| Cell B  || ON 
+|-
+! -DQUDA_GAUGE_ALG
+| Cell B  || ON 
+|-
+! -DQUDA_GAUGE_TOOLS 
+| Cell B  || OFF 
+|-
+! -DQUDA_QDPJIT
+| Cell B  || OFF 
+|-
+! -DQUDA_INTERFACE_QDPJIT 
+| Cell B  || OFF 
+|-
+! -DQUDA_INTERFACE_MILC 
+| Cell B  || ON 
+|-
+! -DQUDA_INTERFACE_CPS 
+| Cell B  || OFF 
+|-
+! -DQUDA_INTERFACE_QDP 
+| Cell B  || ON 
+|-
+! -DQUDA_INTERFACE_TIFR 
+| Cell B  || OFF 
+|-
+! -DQUDA_QMP 
+| Cell B  || ON 
+|-
+! -DQUDA_QIO 
+| Cell B  || OFF 
+|-
+! -DQUDA_OPENMP 
+| Cell B  || OFF
+|-
+! -DQUDA_MULTIGRID 
+| Cell B  || ON 
+|-
+! -DQUDA_MAX_MULTI_BLAS_N 
+| Cell B  || 9 
+|-
+! -DQUDA_BUILD_SHAREDLIB 
+| Cell B  || ON 
+|-
+! -DQUDA_BUILD_ALL_TESTS 
+| Cell B  || ON 
+|-
+! -DQUDA_CTEST_DISABLE_BENCHMARKS 
+| Cell B  || ON 
+|-
+|}
+
+
+
